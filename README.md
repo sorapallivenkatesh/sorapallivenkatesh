@@ -31,8 +31,9 @@
 
 ### 📊 GitHub Stats
 
+![Social Card (OG)](https://api-gitwiz.toolwizhub.com/api/og?username=sorapallivenkatesh&theme=toolwiz)
+
 ![GitHub Streak](https://api-gitwiz.toolwizhub.com/api/streak?username=sorapallivenkatesh&theme=toolwiz)
-![Profile Summary](https://api-gitwiz.toolwizhub.com/api/profile-summary?username=sorapallivenkatesh&theme=toolwiz)
 
 ![GitHub Stats](https://api-gitwiz.toolwizhub.com/api/stats?username=sorapallivenkatesh&theme=toolwiz)
 ![Productivity Clock](https://api-gitwiz.toolwizhub.com/api/commits-by-hour?username=sorapallivenkatesh&theme=toolwiz)
