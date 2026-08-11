@@ -31,12 +31,23 @@
 
 ### 📊 GitHub Stats
 
+![GitHub Streak](https://api-gitwiz.toolwizhub.com/api/streak?username=sorapallivenkatesh&theme=toolwiz)
+![Profile Summary](https://api-gitwiz.toolwizhub.com/api/profile-summary?username=sorapallivenkatesh&theme=toolwiz)
+
+![GitHub Stats](https://api-gitwiz.toolwizhub.com/api/stats?username=sorapallivenkatesh&theme=toolwiz)
+![Productivity Clock](https://api-gitwiz.toolwizhub.com/api/commits-by-hour?username=sorapallivenkatesh&theme=toolwiz)
+
+![Top Languages](https://api-gitwiz.toolwizhub.com/api/languages?username=sorapallivenkatesh&theme=toolwiz)
+![Commits by Weekday](https://api-gitwiz.toolwizhub.com/api/commits-by-weekday?username=sorapallivenkatesh&theme=toolwiz)
+
+<!--
 ![GitHub Streak](https://streak-stats.demolab.com?user=sorapallivenkatesh&theme=dark&hide_border=true)
 
 ![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sorapallivenkatesh&theme=github_dark)
 
 ![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sorapallivenkatesh&theme=github_dark)
 ![Productive Time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sorapallivenkatesh&theme=github_dark&utcOffset=5.5)
+-->
 
 <!--
 ![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sorapallivenkatesh&theme=github_dark)
